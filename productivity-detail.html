@@ -104,16 +104,16 @@ else{document.getElementById("authError").style.display="block";document.getElem
             <strong>Interpretation note:</strong> All 12 months of 2025/26 are now "Final Revised" by NHS England (published 13 August 2026), superseding the previously provisional March figure. Sheffield's early-year figures (Apr–Jun 2025) remain volatile, likely reflecting data restatement effects, and its productivity growth has been negative every month since August 2025.
         </div>
 
-        <h2>2026/27 Year to Date – April to June 2026 (Provisional)</h2>
-        <p class="source-note">Source: NHS England Productivity Growth Estimate, April–June 2026, Provisional (published 8 October 2026), Tables 1a–1c (trusts and England) and Table 2a (Acute &amp; Specialist). Year-to-date figures are calculated by the Shelford secretariat as the mean of the three provisional monthly year-on-year estimates.</p>
+        <h2>2026/27 Year to Date – April to July 2026 (Provisional)</h2>
+        <p class="source-note">Source: NHS England [MI] Productivity Growth Estimates, April–July 2026 (published 12 November 2026; April–June "Revised", July "Provisional"), Tables 1a–1c (trusts and England) and Table 2a (Acute &amp; Specialist). Year-to-date figures are calculated by the Shelford secretariat as the mean of the four monthly year-on-year estimates.</p>
         <div class="data-note">
-            <strong>Not directly comparable with 2025/26:</strong> NHS England has updated the methodology for its 2026/27 estimates (Table 1a, note 5), so the April–June 2026 figures below should not be read as a continuation of the 2025/26 full-year series further down this page. All three months are provisional and may be revised. Sheffield is flagged by NHS England for potential data issues affecting its activity estimate, and for an adjustment to its resource estimate; its figures should be read with caution. King's high productivity growth reflects a large fall in real-terms resource use (inputs down 7.6%) with broadly flat activity, rather than higher output.
+            <strong>Not directly comparable with 2025/26:</strong> NHS England has updated the methodology for its 2026/27 estimates (Table 1a, note 5), so the April–July 2026 figures below should not be read as a continuation of the 2025/26 full-year series further down this page. April–June have now been revised once by NHS England and July is provisional; all may be revised again. Sheffield is flagged by NHS England for potential data issues affecting its activity estimate, and for an adjustment to its resource estimate; its figures should be read with caution. King's high productivity growth reflects a large fall in real-terms resource use (inputs down 7.7%) with broadly flat activity, rather than higher output.
         </div>
         <div class="dashboard-grid">
-            <div class="metric-card"><div class="metric-label">Shelford Group Average</div><div class="metric-value positive">+1.9%</div><div class="metric-benchmark">Apr–Jun 2026 mean · monthly: +2.0% / +1.7% / +2.1%</div></div>
+            <div class="metric-card"><div class="metric-label">Shelford Group Average</div><div class="metric-value positive">+2.0%</div><div class="metric-benchmark">Apr–Jul 2026 mean · monthly: +2.0% / +1.6% / +2.1% / +2.5%</div></div>
             <div class="metric-card"><div class="metric-label">England Average</div><div class="metric-value positive">+1.9%</div><div class="metric-benchmark">All NHS providers, same period</div></div>
             <div class="metric-card"><div class="metric-label">Spending Review Target</div><div class="metric-value">2.0%</div><div class="metric-benchmark">Year-on-year target from SR25</div></div>
-            <div class="metric-card"><div class="metric-label">Acute &amp; Specialist (National)</div><div class="metric-value positive">+1.2%</div><div class="metric-benchmark">Provider type benchmark, Apr–Jun 2026 mean</div></div>
+            <div class="metric-card"><div class="metric-label">Acute &amp; Specialist (National)</div><div class="metric-value positive">+1.3%</div><div class="metric-benchmark">Provider type benchmark, Apr–Jul 2026 mean</div></div>
         </div>
         <div class="table-container">
             <div class="sort-buttons">
@@ -123,10 +123,10 @@ else{document.getElementById("authError").style.display="block";document.getElem
                 <button class="sort-btn" onclick="sortYtdTable('input', event)">Input Growth</button>
             </div>
             <table>
-                <thead><tr><th>Trust</th><th>Apr 2026</th><th>May 2026</th><th>Jun 2026</th><th>Productivity (Apr–Jun mean)</th><th>Output Growth (CWA)</th><th>Input Growth (Resource)</th></tr></thead>
+                <thead><tr><th>Trust</th><th>Apr 2026</th><th>May 2026</th><th>Jun 2026</th><th>Jul 2026</th><th>Productivity (Apr–Jul mean)</th><th>Output Growth (CWA)</th><th>Input Growth (Resource)</th></tr></thead>
                 <tbody id="ytdTableBody"></tbody>
             </table>
-            <p class="source-note" style="margin-bottom:0;">All figures provisional, % year-on-year. † Sheffield flagged by NHS England for potential data issues (Tables 1a–1c notes). Output and input columns are Apr–Jun means of Tables 1b and 1c.</p>
+            <p class="source-note" style="margin-bottom:0;">All figures provisional, % year-on-year. † Sheffield flagged by NHS England for potential data issues (Table 1a note 4; Table 1b note 6; Table 1c note 5 — an adjustment made using additional data submitted by the trust). Output and input columns are Apr–Jul means of Tables 1b and 1c.</p>
         </div>
         <h2>Headline Productivity – 2025/26 Full Year (Apr–Mar)</h2>
         <p class="source-note">Source: NHS England Productivity Growth Estimate, April 2025–March 2026, Final Revised (published 13 August 2026). Full-year figures are calculated as the mean of the 12 "Final Revised" monthly estimates (cross-checked against mean output growth minus mean input growth); standalone monthly figures are shown in the trend chart below.</p>
@@ -233,32 +233,32 @@ else{document.getElementById("authError").style.display="block";document.getElem
         </div>
         -->
 
-        <footer><p>&copy; 2026 Shelford Group | Data updated October 2026 (Productivity: 2026/27 Apr–Jun Provisional, published 8 Oct 2026 · 2025/26 Final Revised, published 13 Aug 2026)</p></footer>
+        <footer><p>&copy; 2026 Shelford Group | Data updated October 2026 (Productivity: 2026/27 Apr–Jul, published 12 Nov 2026 · 2025/26 Final Revised, published 13 Aug 2026)</p></footer>
     </div>
 
     <script>
         // Full-year figures = mean of the 12 "Final Revised" monthly estimates (Table 1a);
         // cross-checked against mean(Table 1b output growth) - mean(Table 1c input growth) — both methods agree closely.
         // Monthly trend = Table 1a, Apr 2025-Mar 2026, all "Final Revised" (published 13 Aug 2026)
-        // 2026/27 year to date (Apr–Jun 2026, provisional) — NHS England Productivity Growth Estimate, published 8 Oct 2026
-        // Tables 1a (productivity), 1b (output/CWA), 1c (input/resource); prod/output/input = mean of the three monthly values
+        // 2026/27 year to date (Apr–Jul 2026) — NHS England [MI] Productivity Growth Estimates, July 2026, published 12 Nov 2026
+        // Tables 1a (productivity), 1b (output/CWA), 1c (input/resource); prod/output/input = mean of the four monthly values (Apr–Jun Revised, Jul Provisional)
         const ytdData = [
-            { name: 'Birmingham', apr: 6.0, may: 2.6, jun: 3.7, prod: 4.1, output: 4.4, input: 0.3, flag: false },
-            { name: 'Cambridge', apr: 7.9, may: 3.9, jun: 3.5, prod: 5.1, output: 3.8, input: -1.2, flag: false },
-            { name: 'GSTT', apr: -4.5, may: -0.6, jun: -0.4, prod: -1.8, output: -0.3, input: 1.7, flag: false },
-            { name: 'Imperial', apr: 1.4, may: 0.3, jun: 3.1, prod: 1.6, output: 2.4, input: 0.8, flag: false },
-            { name: "King's", apr: 8.5, may: 8.4, jun: 8.0, prod: 8.3, output: 0.0, input: -7.6, flag: false },
-            { name: 'Manchester', apr: 1.3, may: 3.0, jun: 4.9, prod: 3.1, output: 3.2, input: 0.2, flag: false },
-            { name: 'Newcastle', apr: 2.7, may: 1.9, jun: 0.6, prod: 1.7, output: -1.0, input: -2.7, flag: false },
-            { name: 'Oxford', apr: 1.1, may: 2.1, jun: 1.1, prod: 1.4, output: 1.8, input: 0.3, flag: false },
-            { name: 'Sheffield', apr: -5.3, may: -5.5, jun: -4.8, prod: -5.2, output: -4.2, input: 1.0, flag: true },
-            { name: 'UCLH', apr: 1.1, may: 0.6, jun: 1.7, prod: 1.1, output: 0.7, input: -0.4, flag: false }
+            { name: 'Birmingham', apr: 6.0, may: 2.6, jun: 3.7, jul: 1.5, prod: 3.5, output: 3.9, input: 0.5, flag: false },
+            { name: 'Cambridge', apr: 6.8, may: 2.8, jun: 2.4, jul: 3.1, prod: 3.8, output: 2.7, input: -1.1, flag: false },
+            { name: 'GSTT', apr: -4.5, may: -0.6, jun: -0.3, jul: 1.3, prod: -1.0, output: 0.0, input: 1.1, flag: false },
+            { name: 'Imperial', apr: 1.3, may: 0.2, jun: 3.1, jul: 3.1, prod: 1.9, output: 2.6, input: 0.6, flag: false },
+            { name: "King's", apr: 8.8, may: 8.6, jun: 8.2, jul: 9.7, prod: 8.8, output: 0.5, input: -7.7, flag: false },
+            { name: 'Manchester', apr: 1.3, may: 3.0, jun: 4.8, jul: 6.3, prod: 3.9, output: 3.1, input: -0.7, flag: false },
+            { name: 'Newcastle', apr: 2.5, may: 1.4, jun: 0.3, jul: -0.2, prod: 1.0, output: -1.5, input: -2.4, flag: false },
+            { name: 'Oxford', apr: 1.3, may: 2.3, jun: 1.3, jul: 1.0, prod: 1.5, output: 2.0, input: 0.6, flag: false },
+            { name: 'Sheffield', apr: -4.9, may: -5.1, jun: -4.4, jul: -2.0, prod: -4.1, output: -3.0, input: 1.1, flag: true },
+            { name: 'UCLH', apr: 1.0, may: 0.4, jun: 1.7, jul: 1.4, prod: 1.1, output: 0.9, input: -0.2, flag: false }
         ];
         function fmtPct(v) { return '<span class="' + (v >= 0 ? 'positive' : 'negative') + '">' + (v >= 0 ? '+' : '\u2212') + Math.abs(v).toFixed(1) + '%</span>'; }
         function sortYtdTable(type, e) {
             const s = [...ytdData];
             if (type === 'alpha') s.sort((a, b) => a.name.localeCompare(b.name)); else s.sort((a, b) => b[type] - a[type]);
-            document.getElementById('ytdTableBody').innerHTML = s.map(t => '<tr><td class="trust-name">' + t.name + (t.flag ? ' †' : '') + '</td><td>' + fmtPct(t.apr) + '</td><td>' + fmtPct(t.may) + '</td><td>' + fmtPct(t.jun) + '</td><td><strong>' + fmtPct(t.prod) + '</strong></td><td>' + fmtPct(t.output) + '</td><td>' + fmtPct(t.input) + '</td></tr>').join('');
+            document.getElementById('ytdTableBody').innerHTML = s.map(t => '<tr><td class="trust-name">' + t.name + (t.flag ? ' †' : '') + '</td><td>' + fmtPct(t.apr) + '</td><td>' + fmtPct(t.may) + '</td><td>' + fmtPct(t.jun) + '</td><td>' + fmtPct(t.jul) + '</td><td><strong>' + fmtPct(t.prod) + '</strong></td><td>' + fmtPct(t.output) + '</td><td>' + fmtPct(t.input) + '</td></tr>').join('');
             if (e) { e.target.parentElement.querySelectorAll('.sort-btn').forEach(b => b.classList.remove('active')); e.target.classList.add('active'); }
         }
         sortYtdTable('alpha', null);

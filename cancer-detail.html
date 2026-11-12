@@ -339,33 +339,33 @@ else{document.getElementById("authError").style.display="block";document.getElem
 
         <!-- Key Metrics -->
         <h2>Cancer Waiting Times Summary</h2>
-        <p class="source-note">Source: NHS England Cancer Waiting Times Statistics, August 2026 (provisional, published October 2026)</p>
+        <p class="source-note">Source: NHS England Cancer Waiting Times Statistics, September 2026 (provisional, published November 2026)</p>
         <div class="dashboard-grid">
             <div class="metric-card">
                 <div class="metric-label">Urgent Suspected Cancer Referrals Seen Within 14 Days</div>
-                <div class="metric-value">76.6%</div>
-                <div class="metric-benchmark">Former two-week-wait standard: 93% (retired Oct 2023) | Shelford average, August 2026 · England: 73.2%</div>
+                <div class="metric-value">78.8%</div>
+                <div class="metric-benchmark">Former two-week-wait standard: 93% (retired Oct 2023) | Shelford average, September 2026 · England: 72.9%</div>
             </div>
             <div class="metric-card">
                 <div class="metric-label">28-Day Faster Diagnosis</div>
-                <div class="metric-value">83.0%</div>
-                <div class="metric-benchmark">Standard: 75% | Shelford average, August 2026 · England: 78.6%</div>
+                <div class="metric-value">79.4%</div>
+                <div class="metric-benchmark">Standard: 75% | Shelford average, September 2026 · England: 76.2%</div>
             </div>
             <div class="metric-card">
                 <div class="metric-label">31-Day Combined Standard</div>
-                <div class="metric-value">88.9%</div>
-                <div class="metric-benchmark">Standard: 96% | Shelford average, August 2026 · England: 92.1%</div>
+                <div class="metric-value">88.0%</div>
+                <div class="metric-benchmark">Standard: 96% | Shelford average, September 2026 · England: 91.5%</div>
             </div>
             <div class="metric-card">
                 <div class="metric-label">62-Day GP Referral to Treatment</div>
-                <div class="metric-value">69.2%</div>
-                <div class="metric-benchmark">Standard: 85% | Shelford average, August 2026 · England: 71.9%</div>
+                <div class="metric-value">66.8%</div>
+                <div class="metric-benchmark">Standard: 85% | Shelford average, September 2026 · England: 70.7%</div>
             </div>
         </div>
 
         <!-- Detailed Performance Table -->
         <h2>Trust-Level Cancer Performance</h2>
-        <p class="source-note">Source: NHS England Cancer Waiting Times Monthly Combined CSV (Provisional), August 2026 (published October 2026)</p>
+        <p class="source-note">Source: NHS England Cancer Waiting Times Monthly Combined CSV (Provisional), September 2026 (published November 2026)</p>
         <div class="table-container">
             <div class="sort-buttons">
                 <button class="sort-btn active" onclick="sortCancerTable('alpha', event)">A-Z</button>
@@ -393,7 +393,7 @@ else{document.getElementById("authError").style.display="block";document.getElem
         <!-- Two Week Wait by Trust -->
         <div class="chart-container">
             <h3>Two Week Wait Performance by Trust</h3>
-            <p class="source-note">Source: NHS England Cancer Waiting Times Monthly Combined CSV (Provisional), August 2026. Urgent suspected cancer referrals seen within 14 days. The former two-week-wait standard of 93% was retired in October 2023 and is noted for reference only.</p>
+            <p class="source-note">Source: NHS England Cancer Waiting Times Monthly Combined CSV (Provisional), September 2026. Urgent suspected cancer referrals seen within 14 days. The former two-week-wait standard of 93% was retired in October 2023 and is noted for reference only.</p>
             <div class="chart-controls">
                 <button class="chart-btn" onclick="sortTwoWeekChart('alpha')">A-Z</button>
                 <button class="chart-btn" onclick="sortTwoWeekChart('highest')">Highest to Lowest</button>
@@ -407,7 +407,7 @@ else{document.getElementById("authError").style.display="block";document.getElem
         <!-- 28-Day Faster Diagnosis Standard -->
         <div class="chart-container">
             <h3>28-Day Faster Diagnosis Standard by Trust</h3>
-            <p class="source-note">Source: NHS England Cancer Waiting Times Monthly Combined CSV (Provisional), August 2026. Standard: 75%.</p>
+            <p class="source-note">Source: NHS England Cancer Waiting Times Monthly Combined CSV (Provisional), September 2026. Standard: 75%.</p>
             <div class="chart-controls">
                 <button class="chart-btn" onclick="sortFDSChart('alpha')">A-Z</button>
                 <button class="chart-btn" onclick="sortFDSChart('highest')">Highest to Lowest</button>
@@ -421,7 +421,7 @@ else{document.getElementById("authError").style.display="block";document.getElem
         <!-- 62-Day GP Referral to Treatment -->
         <div class="chart-container">
             <h3>62-Day GP Referral to First Treatment by Trust</h3>
-            <p class="source-note">Source: NHS England Cancer Waiting Times Monthly Combined CSV (Provisional), August 2026. Standard: 85%.</p>
+            <p class="source-note">Source: NHS England Cancer Waiting Times Monthly Combined CSV (Provisional), September 2026. Standard: 85%.</p>
             <div class="chart-controls">
                 <button class="chart-btn" onclick="sortSixtyTwoChart('alpha')">A-Z</button>
                 <button class="chart-btn" onclick="sortSixtyTwoChart('highest')">Highest to Lowest</button>
@@ -435,7 +435,7 @@ else{document.getElementById("authError").style.display="block";document.getElem
         <!-- Cancer Waiting Times Trends -->
         <div class="chart-container">
             <h3>62-Day Standard Trends (12 Months)</h3>
-            <p class="source-note">Source: NHS England Acute Provider Time Series, August 2025 – August 2026 (published October 2026). Individual trust lines shown alongside Shelford and national averages.</p>
+            <p class="source-note">Source: NHS England Acute Provider Time Series, September 2025 – September 2026 (published 12 November 2026; September provisional). Individual trust lines shown alongside Shelford and national averages.</p>
             <div class="chart-wrapper" style="height: 500px;">
                 <canvas id="cancerTrendChart"></canvas>
             </div>
@@ -444,7 +444,7 @@ else{document.getElementById("authError").style.display="block";document.getElem
         <!-- 31-Day Sub-Standards -->
         <div class="chart-container">
             <h3>31-Day Treatment Standards by Trust</h3>
-            <p class="source-note">Source: NHS England Cancer Waiting Times Monthly Combined CSV (Provisional), August 2026. Shows surgery, drug and radiotherapy sub-standards (all stages). King's radiotherapy figure suppressed (denominator of 3 patients this month); Manchester has no radiotherapy treatments recorded this month.</p>
+            <p class="source-note">Source: NHS England Cancer Waiting Times Monthly Combined CSV (Provisional), September 2026. Shows surgery, drug and radiotherapy sub-standards (all stages). King's radiotherapy figure suppressed (denominator of 2 patients this month); Manchester has no radiotherapy treatments recorded this month.</p>
             <div class="chart-controls">
                 <button class="chart-btn" onclick="sortThirtyOneChart('alpha')">A-Z</button>
                 <button class="chart-btn" onclick="sortThirtyOneChart('surgery')">Sort by Surgery</button>
@@ -458,32 +458,32 @@ else{document.getElementById("authError").style.display="block";document.getElem
         <!-- Two Week Wait Trends -->
         <div class="chart-container">
             <h3>28-Day Faster Diagnosis Standard Trends (12 Months)</h3>
-            <p class="source-note">Source: NHS England Acute Provider Time Series, August 2025 – August 2026 (published October 2026). Two-week wait trend unavailable from this source. Individual trust lines shown alongside Shelford and national averages.</p>
+            <p class="source-note">Source: NHS England Acute Provider Time Series, September 2025 – September 2026 (published 12 November 2026; September provisional). Two-week wait trend unavailable from this source. Individual trust lines shown alongside Shelford and national averages.</p>
             <div class="chart-wrapper" style="height: 500px;">
                 <canvas id="twwTrendChart"></canvas>
             </div>
         </div>
 
         <footer>
-            <p>&copy; 2026 Shelford Group | Data updated October 2026 (Cancer: August 2026, provisional)</p>
+            <p>&copy; 2026 Shelford Group | Data updated November 2026 (Cancer: September 2026, provisional, including trend charts)</p>
         </footer>
     </div>
 
     <script>
-        // Cancer Performance Data - August 2026
-        // Source: NHS England Cancer Waiting Times Monthly Combined CSV (Provisional), August 2026 (Basis=Provider, Cancer_Type=ALL CANCERS)
+        // Cancer Performance Data - September 2026
+        // Source: NHS England Cancer Waiting Times Monthly Combined CSV (Provisional), September 2026 (Basis=Provider, Cancer_Type=ALL CANCERS)
         // 2WW = Urgent Suspected Cancer referral seen within 14 days; FDS ALL ROUTES; 31D ALL STAGES/ALL MODALITIES; 62D ALL ROUTES/ALL MODALITIES; sub-standards ALL STAGES by modality (suppressed where n<5)
         const cancerData = [
-            { name: 'Birmingham', twoWeek: 82.9, fds: 87.1, thirtyOne: 91.3, sixtyTwo: 71.0, surg: 79.9, drug: 98.2, radio: 95.7 },
-            { name: 'Cambridge', twoWeek: 79.5, fds: 82.9, thirtyOne: 92.9, sixtyTwo: 75.1, surg: 89.9, drug: 100.0, radio: 89.0 },
-            { name: 'GSTT', twoWeek: 91.5, fds: 86.7, thirtyOne: 88.9, sixtyTwo: 65.8, surg: 79.2, drug: 97.5, radio: 91.9 },
-            { name: 'Imperial', twoWeek: 91.1, fds: 82.9, thirtyOne: 96.3, sixtyTwo: 66.8, surg: 90.9, drug: 100.0, radio: 97.0 },
-            { name: "King's", twoWeek: 79.3, fds: 78.6, thirtyOne: 95.8, sixtyTwo: 72.2, surg: 92.0, drug: 100.0, radio: null },
-            { name: 'Manchester', twoWeek: 90.6, fds: 81.0, thirtyOne: 94.0, sixtyTwo: 77.1, surg: 92.5, drug: 100.0, radio: null },
-            { name: 'Newcastle', twoWeek: 65.4, fds: 84.1, thirtyOne: 72.4, sixtyTwo: 67.8, surg: 85.0, drug: 95.3, radio: 40.8 },
-            { name: 'Oxford', twoWeek: 60.6, fds: 82.1, thirtyOne: 74.3, sixtyTwo: 66.2, surg: 71.6, drug: 90.0, radio: 60.3 },
-            { name: 'Sheffield', twoWeek: 52.4, fds: 77.0, thirtyOne: 87.5, sixtyTwo: 52.1, surg: 65.6, drug: 97.6, radio: 91.6 },
-            { name: 'UCLH', twoWeek: 72.5, fds: 87.8, thirtyOne: 96.1, sixtyTwo: 77.4, surg: 96.1, drug: 100.0, radio: 94.7 }
+            { name: 'Birmingham', twoWeek: 88.3, fds: 81.9, thirtyOne: 91.7, sixtyTwo: 70.2, surg: 80.7, drug: 97.2, radio: 98.6 },
+            { name: 'Cambridge', twoWeek: 76.5, fds: 76.5, thirtyOne: 95.3, sixtyTwo: 79.2, surg: 88.5, drug: 100.0, radio: 98.7 },
+            { name: 'GSTT', twoWeek: 93.3, fds: 86.5, thirtyOne: 91.3, sixtyTwo: 66.4, surg: 86.9, drug: 96.3, radio: 92.0 },
+            { name: 'Imperial', twoWeek: 82.6, fds: 80.1, thirtyOne: 95.4, sixtyTwo: 67.5, surg: 89.3, drug: 99.3, radio: 96.8 },
+            { name: "King's", twoWeek: 73.5, fds: 73.2, thirtyOne: 95.8, sixtyTwo: 67.1, surg: 91.5, drug: 100.0, radio: null },
+            { name: 'Manchester', twoWeek: 90.6, fds: 80.2, thirtyOne: 90.6, sixtyTwo: 71.8, surg: 88.4, drug: 100.0, radio: null },
+            { name: 'Newcastle', twoWeek: 77.7, fds: 82.8, thirtyOne: 64.3, sixtyTwo: 61.5, surg: 78.4, drug: 89.2, radio: 33.7 },
+            { name: 'Oxford', twoWeek: 61.7, fds: 77.0, thirtyOne: 71.1, sixtyTwo: 56.8, surg: 64.8, drug: 91.4, radio: 55.2 },
+            { name: 'Sheffield', twoWeek: 70.4, fds: 70.0, thirtyOne: 88.4, sixtyTwo: 48.1, surg: 68.7, drug: 97.5, radio: 92.1 },
+            { name: 'UCLH', twoWeek: 73.5, fds: 85.4, thirtyOne: 96.4, sixtyTwo: 79.8, surg: 98.1, drug: 100.0, radio: 95.2 }
         ];
 
         // Sort cancer table
@@ -682,44 +682,42 @@ else{document.getElementById("authError").style.display="block";document.getElem
             sixtyTwoChart.update();
         }
 
-        // 62-Day Trends (13 months) - all data from NHS England Acute Provider Time Series (September 2026 publication)
+        // 62-Day Trends (13 months, Sep 25 - Sep 26) - all data from NHS England Acute Provider Time Series (November 2026 publication)
         // Individual trust lines (thin, no fill) plus Shelford and national averages (bold, filled)
         new Chart(document.getElementById('cancerTrendChart'), {
             type: 'line',
             data: {
-                labels: ['Aug 25', 'Sep 25', 'Oct 25', 'Nov 25', 'Dec 25', 'Jan 26', 'Feb 26', 'Mar 26', 'Apr 26', 'May 26', 'Jun 26', 'Jul 26', 'Aug 26'],
+                labels: ['Sep 25','Oct 25','Nov 25','Dec 25','Jan 26','Feb 26','Mar 26','Apr 26','May 26','Jun 26','Jul 26','Aug 26','Sep 26'],
                 datasets: [{
-                    label: 'Shelford Average (62-Day)',
-                    data: [65.1, 63.8, 63.2, 65.6, 68.4, 64.7, 64.7, 69.5, 67.0, 67.3, 67.0, 68.4, 69.2],
+                    label: 'Shelford Average (62-Day)', data: [63.8,63.2,65.5,68.4,64.7,64.7,69.5,67.0,67.3,67.0,68.4,69.1,66.8],
                     borderColor: '#007B7F', backgroundColor: 'rgba(0, 123, 127, 0.1)', borderWidth: 3, tension: 0.4, fill: true, order: 1
                 }, {
-                    label: 'National Average (62-Day)',
-                    data: [69.3, 68.0, 69.1, 70.5, 72.1, 68.6, 68.9, 72.9, 70.0, 69.6, 69.9, 71.2, 71.9],
+                    label: 'National Average (62-Day)', data: [68.0,69.1,70.5,72.1,68.6,68.9,72.9,70.0,69.6,69.9,71.2,71.9,70.7],
                     borderColor: '#94A3B8', backgroundColor: 'rgba(148, 163, 184, 0.1)', borderWidth: 3, borderDash: [6,3], tension: 0.4, fill: true, order: 2
                 }, {
                     label: 'Standard (85%)',
                     data: [85, 85, 85, 85, 85, 85, 85, 85, 85, 85, 85, 85, 85],
                     borderColor: '#EF4444', borderDash: [5, 5], borderWidth: 2, pointRadius: 0, fill: false, order: 3
                 }, {
-                    label: 'Birmingham', data: [64.1, 62.2, 63.2, 64.5, 68.4, 63.6, 67.3, 72.2, 65.4, 68.0, 70.2, 72.0, 71.0], borderColor: '#007B7F', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
+                    label: 'Birmingham', data: [62.2,63.2,64.5,68.4,63.6,67.3,72.2,65.4,68.0,70.2,72.0,71.0,70.3], borderColor: '#007B7F', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
                 }, {
-                    label: 'Cambridge', data: [72.5, 70.4, 68.9, 74.4, 74.1, 65.6, 68.4, 72.8, 68.7, 70.1, 71.6, 79.2, 75.1], borderColor: '#1A8B8F', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
+                    label: 'Cambridge', data: [70.4,68.9,74.4,74.1,65.6,68.5,72.8,68.7,70.1,71.6,79.2,75.1,79.2], borderColor: '#1A8B8F', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
                 }, {
-                    label: 'GSTT', data: [61.0, 50.3, 50.7, 54.7, 63.4, 57.4, 53.5, 64.6, 67.5, 69.4, 62.4, 61.5, 65.8], borderColor: '#339B9F', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
+                    label: 'GSTT', data: [50.4,50.7,54.7,63.4,57.4,53.5,64.6,67.5,69.4,62.4,61.5,65.9,66.4], borderColor: '#339B9F', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
                 }, {
-                    label: 'Imperial', data: [69.6, 70.3, 72.2, 71.8, 70.6, 71.8, 70.5, 75.4, 68.7, 68.5, 69.5, 65.9, 66.8], borderColor: '#5AABAF', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
+                    label: 'Imperial', data: [70.3,72.2,71.8,70.6,71.8,70.5,75.4,68.7,68.5,69.5,65.9,66.8,67.5], borderColor: '#5AABAF', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
                 }, {
-                    label: "King's", data: [64.5, 58.4, 57.3, 61.0, 65.7, 62.8, 63.7, 73.2, 67.6, 65.8, 70.7, 70.1, 72.2], borderColor: '#75BBBF', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
+                    label: "King's", data: [58.4,57.3,61.0,65.7,62.8,63.7,73.2,67.6,65.8,70.8,70.2,72.2,67.1], borderColor: '#75BBBF', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
                 }, {
-                    label: 'Manchester', data: [63.1, 62.7, 64.0, 66.0, 73.2, 70.1, 73.8, 76.5, 75.5, 73.5, 68.4, 72.8, 77.1], borderColor: '#6A9A87', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
+                    label: 'Manchester', data: [62.7,64.0,66.0,73.2,70.1,73.8,76.5,75.5,73.5,68.4,72.9,77.1,71.8], borderColor: '#6A9A87', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
                 }, {
-                    label: 'Newcastle', data: [70.2, 70.4, 71.6, 71.1, 72.9, 66.1, 68.6, 63.9, 65.0, 65.1, 65.6, 66.8, 67.8], borderColor: '#4A6A5F', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
+                    label: 'Newcastle', data: [70.4,71.6,71.1,72.9,66.1,68.6,63.9,65.0,65.1,65.6,66.8,67.8,61.5], borderColor: '#4A6A5F', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
                 }, {
-                    label: 'Oxford', data: [53.2, 61.5, 63.5, 63.6, 67.6, 66.5, 57.1, 56.8, 60.2, 63.5, 66.6, 64.3, 66.2], borderColor: '#2F4F47', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
+                    label: 'Oxford', data: [61.5,63.5,63.6,67.6,66.5,57.1,56.8,60.2,63.5,66.6,64.3,66.2,56.8], borderColor: '#2F4F47', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
                 }, {
-                    label: 'Sheffield', data: [53.5, 51.5, 42.6, 48.5, 50.9, 47.7, 46.7, 57.5, 53.4, 50.8, 49.1, 54.1, 52.1], borderColor: '#1F3F37', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
+                    label: 'Sheffield', data: [51.5,42.6,48.5,51.0,47.7,46.7,57.5,53.4,50.8,49.1,54.1,52.1,48.1], borderColor: '#1F3F37', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
                 }, {
-                    label: 'UCLH', data: [79.1, 80.1, 78.4, 79.9, 76.9, 75.7, 77.6, 81.8, 78.4, 78.3, 75.5, 77.5, 77.4], borderColor: '#8FB0A3', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
+                    label: 'UCLH', data: [80.2,78.4,79.9,76.9,75.7,77.6,81.8,78.4,78.3,75.5,77.5,77.4,79.8], borderColor: '#8FB0A3', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
                 }]
             },
             options: {
@@ -818,7 +816,7 @@ else{document.getElementById("authError").style.display="block";document.getElem
         new Chart(document.getElementById('twwTrendChart'), {
             type: 'line',
             data: {
-                labels: ['Aug 25', 'Sep 25', 'Oct 25', 'Nov 25', 'Dec 25', 'Jan 26', 'Feb 26', 'Mar 26', 'Apr 26', 'May 26', 'Jun 26', 'Jul 26', 'Aug 26'],
+                labels: ['Sep 25','Oct 25','Nov 25','Dec 25','Jan 26','Feb 26','Mar 26','Apr 26','May 26','Jun 26','Jul 26','Aug 26','Sep 26'],
                 datasets: [{
                     label: 'FDS (Shelford Average)',
                     data: [76.6, 75.2, 78.3, 79.0, 79.6, 76.7, 84.5, 84.1, 80.1, 83.2, 82.7, 83.7, 83.0],
@@ -832,25 +830,25 @@ else{document.getElementById("authError").style.display="block";document.getElem
                     data: [75, 75, 75, 75, 75, 75, 75, 75, 75, 75, 75, 75, 75],
                     borderColor: '#F59E0B', borderDash: [5, 5], borderWidth: 2, pointRadius: 0, fill: false, order: 3
                 }, {
-                    label: 'Birmingham', data: [75.2, 75.0, 75.0, 78.5, 83.5, 80.9, 86.0, 85.4, 84.4, 87.0, 86.6, 86.7, 87.1], borderColor: '#007B7F', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
+                    label: 'Birmingham', data: [75.0,75.0,78.5,83.5,80.9,86.0,85.4,84.4,87.0,86.6,86.8,87.1,81.9], borderColor: '#007B7F', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
                 }, {
-                    label: 'Cambridge', data: [73.4, 69.4, 81.9, 85.1, 85.6, 82.9, 89.1, 86.8, 80.3, 84.0, 83.8, 86.1, 82.9], borderColor: '#1A8B8F', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
+                    label: 'Cambridge', data: [69.4,81.9,85.1,85.6,82.9,89.1,86.8,80.3,84.0,83.8,86.1,82.9,76.5], borderColor: '#1A8B8F', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
                 }, {
-                    label: 'GSTT', data: [83.2, 83.6, 83.0, 85.0, 82.0, 75.8, 84.2, 86.8, 79.1, 85.4, 83.6, 86.8, 86.7], borderColor: '#339B9F', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
+                    label: 'GSTT', data: [83.6,83.0,85.0,82.0,75.9,84.2,86.8,79.1,85.4,83.6,86.8,86.7,86.5], borderColor: '#339B9F', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
                 }, {
-                    label: 'Imperial', data: [82.6, 81.3, 82.3, 82.1, 82.8, 80.4, 84.5, 84.3, 80.0, 82.3, 80.7, 82.3, 82.9], borderColor: '#5AABAF', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
+                    label: 'Imperial', data: [81.3,82.3,82.1,82.8,80.4,84.5,84.3,80.0,82.3,80.7,82.3,82.9,80.1], borderColor: '#5AABAF', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
                 }, {
-                    label: "King's", data: [73.0, 71.3, 72.6, 72.7, 74.9, 73.1, 81.9, 78.8, 76.7, 79.5, 78.8, 80.7, 78.6], borderColor: '#75BBBF', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
+                    label: "King's", data: [71.3,72.6,72.7,74.9,73.1,81.9,78.8,76.7,79.5,78.8,80.7,78.6,73.2], borderColor: '#75BBBF', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
                 }, {
-                    label: 'Manchester', data: [73.3, 72.1, 78.3, 80.9, 80.4, 78.7, 84.5, 83.4, 79.1, 83.0, 80.0, 80.1, 81.0], borderColor: '#6A9A87', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
+                    label: 'Manchester', data: [72.2,78.3,80.9,80.4,78.7,84.5,83.4,79.1,83.0,80.0,80.1,81.1,80.2], borderColor: '#6A9A87', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
                 }, {
-                    label: 'Newcastle', data: [72.0, 68.6, 69.1, 65.5, 68.3, 66.5, 85.6, 86.4, 83.1, 85.0, 84.6, 85.3, 84.1], borderColor: '#4A6A5F', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
+                    label: 'Newcastle', data: [68.6,69.1,65.5,68.4,66.5,85.6,86.4,83.1,85.0,84.6,85.3,84.1,82.8], borderColor: '#4A6A5F', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
                 }, {
-                    label: 'Oxford', data: [79.6, 77.8, 81.0, 81.4, 80.4, 76.2, 82.7, 82.9, 80.5, 85.3, 82.5, 83.4, 82.1], borderColor: '#2F4F47', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
+                    label: 'Oxford', data: [77.8,81.0,81.4,80.4,76.2,82.7,82.9,80.5,85.3,82.5,83.4,82.1,77.0], borderColor: '#2F4F47', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
                 }, {
-                    label: 'Sheffield', data: [69.0, 68.2, 71.8, 73.9, 75.0, 71.4, 80.9, 80.9, 77.3, 77.8, 79.4, 80.2, 77.0], borderColor: '#1F3F37', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
+                    label: 'Sheffield', data: [68.2,71.8,73.9,75.1,71.4,80.9,80.9,77.3,77.8,79.4,80.2,77.0,70.0], borderColor: '#1F3F37', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
                 }, {
-                    label: 'UCLH', data: [84.9, 84.6, 87.9, 84.9, 82.7, 80.7, 85.5, 84.8, 80.8, 82.4, 87.3, 85.4, 87.8], borderColor: '#8FB0A3', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
+                    label: 'UCLH', data: [84.6,88.0,84.9,82.7,80.7,85.5,84.8,80.8,82.4,87.3,85.4,87.8,85.4], borderColor: '#8FB0A3', borderWidth: 1, pointRadius: 0, tension: 0.4, fill: false, order: 4
                 }]
             },
             options: {

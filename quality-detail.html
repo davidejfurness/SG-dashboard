@@ -93,18 +93,18 @@ else{document.getElementById("authError").style.display="block";document.getElem
 
         <!-- KPI Summary -->
         <h2>Patient Experience &amp; Safety Summary</h2>
-        <p class="source-note">Source: NHS England Friends &amp; Family Test MacroWebfiles, July 2026; Learning from Patient Safety Events Quarterly Publication, Q4 2025/26</p>
+        <p class="source-note">Source: NHS England Friends &amp; Family Test MacroWebfiles, August 2026; Learning from Patient Safety Events Quarterly Publication, Q1 2026/27</p>
         <div class="dashboard-grid">
-            <div class="metric-card"><div class="metric-label">FFT: A&amp;E Recommend</div><div class="metric-value">78.1%</div><div class="metric-benchmark">Shelford average, July 2026 · England: 77.3%</div></div>
-            <div class="metric-card"><div class="metric-label">FFT: Inpatient Recommend</div><div class="metric-value">94.2%</div><div class="metric-benchmark">Shelford average, July 2026 · England: 94.3%</div></div>
-            <div class="metric-card"><div class="metric-label">FFT: Outpatient Recommend</div><div class="metric-value">94.6%</div><div class="metric-benchmark">Shelford average, July 2026 · England: 94.0%</div></div>
-            <div class="metric-card"><div class="metric-label">FFT: Maternity Recommend</div><div class="metric-value">89.5%</div><div class="metric-benchmark">Shelford average (combined across all touchpoints), July 2026 · England: 91.1%</div></div>
-            <div class="metric-card"><div class="metric-label">Safety Event Recording Rate</div><div class="metric-value">67.5</div><div class="metric-benchmark">Per 1,000 bed days · Shelford average, Q4 2025/26</div></div>
+            <div class="metric-card"><div class="metric-label">FFT: A&amp;E Recommend</div><div class="metric-value">78.7%</div><div class="metric-benchmark">Shelford average, August 2026 · England: 78.1%</div></div>
+            <div class="metric-card"><div class="metric-label">FFT: Inpatient Recommend</div><div class="metric-value">94.3%</div><div class="metric-benchmark">Shelford average, August 2026 · England: 94.2%</div></div>
+            <div class="metric-card"><div class="metric-label">FFT: Outpatient Recommend</div><div class="metric-value">93.7%</div><div class="metric-benchmark">Shelford average, August 2026 · England: 94.0%</div></div>
+            <div class="metric-card"><div class="metric-label">FFT: Maternity Recommend</div><div class="metric-value">90.8%</div><div class="metric-benchmark">Shelford average (combined across all touchpoints), August 2026 · England: 90.4%</div></div>
+            <div class="metric-card"><div class="metric-label">Safety Event Recording Rate</div><div class="metric-value">70.2</div><div class="metric-benchmark">Per 1,000 bed days · Shelford average, Q1 2026/27</div></div>
         </div>
 
         <!-- Combined Performance Table -->
         <h2>Trust-Level Quality Performance</h2>
-        <p class="source-note">Source: NHS England FFT MacroWebfiles (A&amp;E, Inpatient, Outpatient, Maternity), July 2026; Learning from Patient Safety Events, Q4 2025/26</p>
+        <p class="source-note">Source: NHS England FFT MacroWebfiles (A&amp;E, Inpatient, Outpatient, Maternity), August 2026; Learning from Patient Safety Events, Q1 2026/27</p>
         <div class="table-container">
             <div class="sort-buttons">
                 <button class="sort-btn active" onclick="sortTable('alpha', event)">A-Z</button>
@@ -122,42 +122,42 @@ else{document.getElementById("authError").style.display="block";document.getElem
         <h2>Patient Experience – Friends &amp; Family Test</h2>
 
         <div class="chart-container"><h3>Friends &amp; Family Test – Recommendation Rates by Trust</h3>
-            <p class="source-note">Source: NHS England FFT MacroWebfiles (A&amp;E, Inpatient, Outpatient, Maternity), July 2026 (published September 2026). Shows % of respondents rating experience as 'Good' or 'Very Good'. Maternity figure is combined across all four touchpoints (Antenatal, Birth, Postnatal Ward, Postnatal Community). King's and UCLH: only 2 of 4 touchpoints had usable data this month (remainder suppressed for small denominators).</p>
+            <p class="source-note">Source: NHS England FFT MacroWebfiles (A&amp;E, Inpatient, Outpatient, Maternity), August 2026 (published October 2026). Shows % of respondents rating experience as 'Good' or 'Very Good'. Maternity figure is combined across all four touchpoints (Antenatal, Birth, Postnatal Ward, Postnatal Community). King's, Oxford and UCLH: only 2 of 4 touchpoints had usable data this month; Birmingham, Cambridge and GSTT 3 of 4 (remainder suppressed for small denominators).</p>
             <div class="chart-wrapper"><canvas id="fftChart"></canvas></div></div>
 
         <!-- Patient Safety Events -->
         <h2>Learning from Patient Safety Events</h2>
 
         <div class="chart-container"><h3>Patient Safety Event Recording Rate by Trust</h3>
-            <p class="source-note">Source: NHS England Learning from Patient Safety Events Quarterly Publication, Q4 2025/26. Rate per 1,000 bed days. Higher rates generally indicate a stronger reporting culture.</p>
+            <p class="source-note">Source: NHS England Learning from Patient Safety Events Quarterly Publication, Q1 2026/27 (April–June 2026, published September 2026). Rate per 1,000 bed days. Higher rates generally indicate a stronger reporting culture.</p>
             <div class="chart-controls"><button class="chart-btn" onclick="sortSafetyChart('alpha')">A-Z</button><button class="chart-btn" onclick="sortSafetyChart('highest')">Highest to Lowest</button><button class="chart-btn" onclick="sortSafetyChart('lowest')">Lowest to Highest</button></div>
             <div class="chart-wrapper"><canvas id="safetyRateChart"></canvas></div></div>
 
         <div class="chart-container"><h3>Safety Events, Bed Days and Recording Rate by Trust</h3>
-            <p class="source-note">Source: NHS England Learning from Patient Safety Events Quarterly Publication, Q4 2025/26. Bars show event counts and bed days (activity denominator); line shows the resulting rate per 1,000 bed days.</p>
+            <p class="source-note">Source: NHS England Learning from Patient Safety Events Quarterly Publication, Q1 2026/27. Bars show event counts and bed days (activity denominator); line shows the resulting rate per 1,000 bed days.</p>
             <div class="chart-wrapper"><canvas id="safetyVolumeChart"></canvas></div></div>
 
-        <footer><p>&copy; 2026 Shelford Group | Data updated September 2026 (FFT: July 2026 · Safety events: Q4 2025/26)</p></footer>
+        <footer><p>&copy; 2026 Shelford Group | Data updated November 2026 (FFT: August 2026 · Safety events: Q1 2026/27)</p></footer>
     </div>
 
     <script>
         // Quality data - all verified from source files
-        // FFT: NHS England FFT MacroWebfiles (A&E, Inpatient, Outpatient, Maternity), July 2026
+        // FFT: NHS England FFT MacroWebfiles (A&E, Inpatient, Outpatient, Maternity), August 2026
         // Maternity = combined weighted % across all 4 touchpoints (Antenatal, Birth, Postnatal Ward, Postnatal Community);
-        // King's and UCLH: 2 of 4 touchpoints usable this month, rest suppressed (small denominators)
-        // Safety: NHS England Learning from Patient Safety Events Q4 2025/26 (unchanged — no new quarterly source this update)
+        // King's, Oxford, UCLH: 2 of 4 touchpoints usable; Birmingham, Cambridge, GSTT: 3 of 4 (rest suppressed). Touchpoint % x responses where breakdown suppressed
+        // Safety: NHS England Learning from Patient Safety Events Q1 2026/27 (Recording-Rates-and-Median-Lag-by-NHS-Trusts-2026_27_Q1.csv)
         // ratio = incidents / bedDays (raw proportion, i.e. rate per 1 bed day)
         const qualityData = [
-            { name: 'Birmingham', fftAE: 70.9, fftIP: 90.2, fftOP: 95.6, fftMat: 78.7, safetyRate: 59.9, safetyLag: 0, incidents: 15043, bedDays: 251157 },
-            { name: 'Cambridge', fftAE: 81.1, fftIP: 93.5, fftOP: 93.9, fftMat: 86.2, safetyRate: 68.0, safetyLag: 0, incidents: 6131, bedDays: 90162 },
-            { name: 'GSTT', fftAE: 83.4, fftIP: 96.5, fftOP: 94.1, fftMat: 92.4, safetyRate: 80.2, safetyLag: 0, incidents: 7914, bedDays: 98621 },
-            { name: 'Imperial', fftAE: 82.1, fftIP: 95.4, fftOP: 94.7, fftMat: 96.2, safetyRate: 69.4, safetyLag: 0, incidents: 6625, bedDays: 95456 },
-            { name: "King's", fftAE: 66.1, fftIP: 93.0, fftOP: 92.7, fftMat: 95.9, safetyRate: 63.9, safetyLag: 0, incidents: 7472, bedDays: 116892 },
-            { name: 'Manchester', fftAE: 85.7, fftIP: 96.6, fftOP: 99.2, fftMat: 90.5, safetyRate: 86.2, safetyLag: 0, incidents: 15595, bedDays: 180958 },
-            { name: 'Newcastle', fftAE: 73.6, fftIP: 95.2, fftOP: 95.2, fftMat: 85.0, safetyRate: 41.1, safetyLag: 0, incidents: 4834, bedDays: 117585 },
-            { name: 'Oxford', fftAE: 82.2, fftIP: 93.1, fftOP: 94.2, fftMat: 91.3, safetyRate: 79.7, safetyLag: 0, incidents: 7017, bedDays: 88087 },
-            { name: 'Sheffield', fftAE: 75.2, fftIP: 93.4, fftOP: 94.1, fftMat: 87.8, safetyRate: 60.3, safetyLag: 0, incidents: 7851, bedDays: 130108 },
-            { name: 'UCLH', fftAE: 80.9, fftIP: 95.1, fftOP: 92.6, fftMat: 90.7, safetyRate: 66.1, safetyLag: 0, incidents: 4141, bedDays: 62644 }
+            { name: 'Birmingham', fftAE: 73.0, fftIP: 89.9, fftOP: 91.7, fftMat: 76.8, safetyRate: 63.3, safetyLag: 0, incidents: 15668, bedDays: 247615 },
+            { name: 'Cambridge', fftAE: 81.9, fftIP: 92.6, fftOP: 93.7, fftMat: 93.4, safetyRate: 68.6, safetyLag: 0, incidents: 6248, bedDays: 91136 },
+            { name: 'GSTT', fftAE: 87.7, fftIP: 95.9, fftOP: 92.8, fftMat: 87.0, safetyRate: 85.9, safetyLag: 0, incidents: 8121, bedDays: 94533 },
+            { name: 'Imperial', fftAE: 84.8, fftIP: 95.3, fftOP: 94.4, fftMat: 93.8, safetyRate: 74.8, safetyLag: 0, incidents: 7065, bedDays: 94478 },
+            { name: "King's", fftAE: 65.9, fftIP: 94.3, fftOP: 90.6, fftMat: 93.8, safetyRate: 62.1, safetyLag: 0, incidents: 7403, bedDays: 119189 },
+            { name: 'Manchester', fftAE: 86.0, fftIP: 96.0, fftOP: 99.1, fftMat: 92.3, safetyRate: 90.6, safetyLag: 0, incidents: 16231, bedDays: 179094 },
+            { name: 'Newcastle', fftAE: 73.9, fftIP: 95.2, fftOP: 94.6, fftMat: 89.7, safetyRate: 45.0, safetyLag: 0, incidents: 5025, bedDays: 111593 },
+            { name: 'Oxford', fftAE: 83.1, fftIP: 93.7, fftOP: 94.0, fftMat: 94.4, safetyRate: 85.8, safetyLag: 0, incidents: 7522, bedDays: 87672 },
+            { name: 'Sheffield', fftAE: 70.4, fftIP: 93.2, fftOP: 92.4, fftMat: 92.2, safetyRate: 60.3, safetyLag: 0, incidents: 7183, bedDays: 119098 },
+            { name: 'UCLH', fftAE: 80.8, fftIP: 96.4, fftOP: 93.4, fftMat: 94.9, safetyRate: 65.7, safetyLag: 0, incidents: 4033, bedDays: 61372 }
         ];
 
         // Sortable table
