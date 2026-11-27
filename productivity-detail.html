@@ -90,7 +90,7 @@ else{document.getElementById("authError").style.display="block";document.getElem
     <div class="container">
         <header>
             <a href="index.html" class="logo-link"><img src="shelford-logo.jpg" alt="Shelford Group" class="logo"></a>
-            <div><h1>NHS Productivity & Finance</h1><p class="subtitle">Trust-level productivity growth estimates and in-year financial positions</p></div>
+            <div><h1>NHS Productivity & Finance</h1><p class="subtitle">Trust-level productivity growth estimates, surgical efficiency and in-year financial positions</p></div>
         </header>
         <nav><div style="display: flex; gap: 1.5rem; flex-wrap: wrap;">
             <a href="index.html">Overview</a><a href="rtt-detail.html">RTT & Elective Care</a><a href="ae-detail.html">A&E & Urgent Care</a><a href="cancer-detail.html">Cancer Services</a><a href="outpatient-detail.html">Outpatient Transformation</a><a href="quality-detail.html">Patient Safety & Quality</a><a href="capacity-detail.html">Capacity & Beds</a><a href="workforce-detail.html">Workforce</a><a href="research-detail.html">Research & Clinical Trials</a><a href="productivity-detail.html" class="active">Productivity & Finance</a>
@@ -179,6 +179,60 @@ else{document.getElementById("authError").style.display="block";document.getElem
             <div class="chart-wrapper" style="height: 450px;"><canvas id="trendChart"></canvas></div>
         </div>
 
+        <!-- ===== SURGICAL EFFICIENCY (GIRFT) — Open Model Health System, reproduced with NHS England permission (26 Nov 2026) ===== -->
+        <div style="border-top: 3px solid var(--shelford-teal); margin-top: 4rem; padding-top: 2rem;">
+        <h2 id="surgical-efficiency">Surgical Efficiency (GIRFT) – 12 Months to Q1 2026/27</h2>
+        <p class="source-note">Source: NHS England, <a href="https://open.model.nhs.uk/compartments/a966dcc0-b773-4626-8c0e-34106add5baa" style="color: var(--shelford-teal);">Open Model Health System</a>, Anaesthetics &amp; Perioperative Medicine compartment (GIRFT metrics), rolling 12 months to the end of Q1 2026/27 (April–June 2026), updated October 2026. Underlying data: Hospital Episode Statistics. Reproduced with the permission of NHS England.</p>
+
+        <div class="info-box">
+            <strong>About these measures:</strong> These are Getting It Right First Time (GIRFT) perioperative metrics. They cover elective surgery classed as "restrictive" or "intermediate" under the Abbott surgical categories. A higher day case rate and shorter length of stay generally mean beds and theatre capacity are used more efficiently; readmission rates are the quality check that shorter stays are not causing harm. The <strong>national median</strong> is the median of the 133 NHS providers shown on the portal (independent providers excluded). The <strong>GIRFT benchmark</strong> is GIRFT's standard, generally informed by the top decile of trusts in 2019. NHS England notes that these medians are calculated from trust values rather than patient-level data.
+        </div>
+
+        <div class="data-note">
+            <strong>Interpretation note:</strong> Shelford trusts are large tertiary centres with complex surgical case mix, which tends to lower day case rates and lengthen stays compared with smaller trusts. The portal cautions that variation may also reflect recording practice and service configuration. <strong>UCLH</strong> shows 100% of intended day cases delivered (23,570 of 23,575; counts rounded to the nearest 5), which is likely to reflect how conversions to inpatient stays are recorded. UCLH is therefore excluded from the Shelford mean for this measure only. Elsewhere, the Shelford figure is an unweighted mean of the ten trust values.
+        </div>
+
+        <div class="dashboard-grid">
+            <div class="metric-card"><div class="metric-label">Intended Day Case Rate (Shelford Mean)</div><div class="metric-value">72.1%</div><div class="metric-benchmark">National median: 78.3% · GIRFT benchmark: 85.3%</div></div>
+            <div class="metric-card"><div class="metric-label">Same-Day Discharge Rate (Shelford Mean)</div><div class="metric-value">70.2%</div><div class="metric-benchmark">Elective surgery, 0-day stay · National median: 75.9%</div></div>
+            <div class="metric-card"><div class="metric-label">Elective Inpatient Length of Stay (Shelford Mean)</div><div class="metric-value">4.1 days</div><div class="metric-benchmark">National median: 2.7 · GIRFT benchmark: 2.3</div></div>
+            <div class="metric-card"><div class="metric-label">30-Day Readmission after Elective Inpatient Surgery</div><div class="metric-value">5.9%</div><div class="metric-benchmark">Shelford mean · National median: 5.0% · GIRFT benchmark: 3.8%</div></div>
+        </div>
+
+        <div class="table-container">
+            <h3>Trust-Level Surgical Efficiency – 12 Months to Q1 2026/27</h3>
+            <div class="sort-buttons" id="girftSortBtns">
+                <button class="sort-btn active" onclick="sortGirftTable('alpha', event)">A-Z</button>
+                <button class="sort-btn" onclick="sortGirftTable('dcIntent', event)">Day Case Intent</button>
+                <button class="sort-btn" onclick="sortGirftTable('zeroLos', event)">Same-Day Discharge</button>
+                <button class="sort-btn" onclick="sortGirftTable('dcDelivered', event)">Day Cases Delivered</button>
+                <button class="sort-btn" onclick="sortGirftTable('dcReadmit', event)">Day Case Readmission</button>
+                <button class="sort-btn" onclick="sortGirftTable('elLos', event)">Elective LOS</button>
+                <button class="sort-btn" onclick="sortGirftTable('elReadmit', event)">Elective Readmission</button>
+            </div>
+            <table>
+                <thead><tr><th>Trust</th><th>Intended as day case %</th><th>0-day stay %</th><th>Intended day cases delivered %</th><th>Readmission after day case %</th><th>Elective inpatient LOS (days)</th><th>Readmission after elective inpatient %</th></tr></thead>
+                <tbody id="girftTableBody"></tbody>
+            </table>
+            <p class="source-note" style="margin-bottom:0;">Higher is better for the first three columns; lower is better for the last three. Readmission after day case = emergency readmission with a zero-day stay within 30 days; readmission after elective inpatient = emergency readmission with a stay of more than zero days within 30 days. † See interpretation note above. Shelford mean = unweighted mean of the ten trusts, except ‡ day cases delivered, which excludes UCLH (mean of nine trusts). National median and GIRFT benchmark as shown on the portal (no benchmark is published for the 0-day stay measure).</p>
+        </div>
+
+        <div class="chart-container">
+            <h3 id="girftChartTitle">Surgical Efficiency by Trust</h3>
+            <p class="source-note" id="girftChartNote">Source: NHS England, Open Model Health System, 12 months to Q1 2026/27.</p>
+            <div class="chart-controls" id="girftChartBtns">
+                <button class="chart-btn" onclick="showGirftMetric('dcIntent')">Day Case Intent</button>
+                <button class="chart-btn" onclick="showGirftMetric('zeroLos')">Same-Day Discharge</button>
+                <button class="chart-btn" onclick="showGirftMetric('dcDelivered')">Day Cases Delivered</button>
+                <button class="chart-btn" onclick="showGirftMetric('dcReadmit')">Day Case Readmission</button>
+                <button class="chart-btn" onclick="showGirftMetric('elLos')">Elective LOS</button>
+                <button class="chart-btn" onclick="showGirftMetric('elReadmit')">Elective Readmission</button>
+            </div>
+            <div class="chart-wrapper"><canvas id="girftChart"></canvas></div>
+        </div>
+        </div>
+        <!-- ===== END SURGICAL EFFICIENCY ===== -->
+
         <!-- HIDDEN PENDING DATA: Financial Position section hidden pending updated Shelford CFO Monthly Update file. Last displayed data was M9 YTD (December 2025). Restore when new CFO data is received.
         ===== FINANCE SECTION =====
         <div style="border-top: 3px solid var(--shelford-teal); margin-top: 4rem; padding-top: 2rem;">
@@ -233,7 +287,7 @@ else{document.getElementById("authError").style.display="block";document.getElem
         </div>
         -->
 
-        <footer><p>&copy; 2026 Shelford Group | Data updated October 2026 (Productivity: 2026/27 Apr–Jul, published 12 Nov 2026 · 2025/26 Final Revised, published 13 Aug 2026)</p></footer>
+        <footer><p>&copy; 2026 Shelford Group | Data updated October 2026 (Productivity: 2026/27 Apr–Jul, published 12 Nov 2026 · 2025/26 Final Revised, published 13 Aug 2026) · Surgical efficiency: Open Model Health System, 12 months to Q1 2026/27, reproduced with the permission of NHS England</p></footer>
     </div>
 
     <script>
@@ -390,6 +444,89 @@ else{document.getElementById("authError").style.display="block";document.getElem
                 scales: { y: { ticks: { callback: v => (v >= 0 ? '+' : '') + v + '%' } } }
             }
         });
+
+        // ===== SURGICAL EFFICIENCY (GIRFT) =====
+        // Source: NHS England, Open Model Health System (open.model.nhs.uk), Anaesthetics & Perioperative Medicine compartment.
+        // Rolling 12 months to Q1 2026/27, portal "Updated: October 2026". Values as displayed on each metric's Variation chart
+        // (Provider level, National scope, independent providers off, n=133). Captured 27 Nov 2026; full log in open-mhs-capture-log.csv.
+        // Reproduced with NHS England's written permission (Model Health System Team, 26 Nov 2026, ticket INC4705894).
+        // Metric pages: dcIntent /metrics/3342fd69-aac0-402c-b9d3-08dac257f022 · zeroLos /metrics/a5453cf6-5233-47c5-9403-441b60382028
+        //   dcDelivered /metrics/2fcc2f1c-01f3-4c72-8ee3-3c6bcf176453 · dcReadmit /metrics/e66381c0-b428-424d-adf6-4ae57e9def5d
+        //   elLos /metrics/a1c6f2ce-4995-4e6c-96ff-28c0026fbee0 · elReadmit /metrics/5dab929e-d59a-44da-9fc5-f95eb56f943f
+        const girftData = [
+            { name: 'Birmingham', dcIntent: 78.7, zeroLos: 75.1, dcDelivered: 92.6, dcReadmit: 1.6, elLos: 4.1, elReadmit: 6.9 },
+            { name: 'Cambridge', dcIntent: 74.0, zeroLos: 69.3, dcDelivered: 88.1, dcReadmit: 0.4, elLos: 4.1, elReadmit: 6.1 },
+            { name: 'GSTT', dcIntent: 61.2, zeroLos: 62.1, dcDelivered: 90.8, dcReadmit: 0.5, elLos: 5.4, elReadmit: 5.6 },
+            { name: 'Imperial', dcIntent: 70.8, zeroLos: 68.4, dcDelivered: 92.0, dcReadmit: 1.2, elLos: 3.7, elReadmit: 4.4 },
+            { name: "King's", dcIntent: 75.5, zeroLos: 75.5, dcDelivered: 93.7, dcReadmit: 0.3, elLos: 4.7, elReadmit: 5.2 },
+            { name: 'Manchester', dcIntent: 72.9, zeroLos: 68.2, dcDelivered: 85.5, dcReadmit: 0.7, elLos: 4.0, elReadmit: 5.5 },
+            { name: 'Newcastle', dcIntent: 78.5, zeroLos: 75.6, dcDelivered: 93.3, dcReadmit: 1.6, elLos: 3.9, elReadmit: 7.4 },
+            { name: 'Oxford', dcIntent: 73.3, zeroLos: 69.9, dcDelivered: 91.5, dcReadmit: 2.1, elLos: 3.7, elReadmit: 6.7 },
+            { name: 'Sheffield', dcIntent: 73.8, zeroLos: 75.4, dcDelivered: 94.3, dcReadmit: 1.3, elLos: 3.5, elReadmit: 6.4 },
+            { name: 'UCLH', dcIntent: 62.6, zeroLos: 62.6, dcDelivered: 100.0, dcReadmit: 0.6, elLos: 4.2, elReadmit: 4.6, flag: true }
+        ];
+        // Portal comparators (chart legend): national median = "Provider Median"; GIRFT benchmark = "Benchmark" (none for zeroLos)
+        const girftMeta = {
+            dcIntent:    { label: 'Elective admissions intended as day case (%)', unit: '%', higherBetter: true,  median: 78.3, bench: 85.3 },
+            zeroLos:     { label: 'Elective admissions with 0-day length of stay (%)', unit: '%', higherBetter: true,  median: 75.9, bench: null },
+            dcDelivered: { label: 'Intended day cases successfully delivered (%)', unit: '%', higherBetter: true,  median: 92.7, bench: 96.5 },
+            dcReadmit:   { label: 'Emergency readmission (0-day stay) within 30 days of day case (%)', unit: '%', higherBetter: false, median: 1.2, bench: 0.6 },
+            elLos:       { label: 'Mean length of stay, elective inpatient surgery (days)', unit: ' days', higherBetter: false, median: 2.7, bench: 2.3 },
+            elReadmit:   { label: 'Emergency readmission (>0-day stay) within 30 days of elective inpatient surgery (%)', unit: '%', higherBetter: false, median: 5.0, bench: 3.8 }
+        };
+        const girftKeys = Object.keys(girftMeta);
+        // Shelford mean computed from the trust values (unweighted). For dcDelivered only, UCLH (flag) is excluded
+        // because its 100% appears to reflect recording practice (see interpretation note) — mean of 9 trusts.
+        const girftMean = {};
+        girftKeys.forEach(k => {
+            const inc = girftData.filter(d => !(k === 'dcDelivered' && d.flag));
+            girftMean[k] = inc.reduce((s, d) => s + d[k], 0) / inc.length;
+        });
+        const girftFmt = (k, v) => k === 'elLos' ? v.toFixed(1) : v.toFixed(1) + '%';
+
+        function sortGirftTable(field, e) {
+            const s = [...girftData];
+            if (field === 'alpha') s.sort((a, b) => a.name.localeCompare(b.name));
+            else s.sort((a, b) => girftMeta[field].higherBetter ? b[field] - a[field] : a[field] - b[field]);
+            const rows = s.map(t => '<tr><td class="trust-name">' + t.name + '</td>' + girftKeys.map(k => '<td>' + girftFmt(k, t[k]) + ((t.flag && k === 'dcDelivered') ? ' †' : '') + '</td>').join('') + '</tr>');
+            rows.push('<tr style="font-weight:600;background:rgba(0,123,127,0.05)"><td>Shelford mean</td>' + girftKeys.map(k => '<td>' + girftFmt(k, girftMean[k]) + (k === 'dcDelivered' ? ' ‡' : '') + '</td>').join('') + '</tr>');
+            rows.push('<tr style="color:var(--text-mid)"><td>National median</td>' + girftKeys.map(k => '<td>' + girftFmt(k, girftMeta[k].median) + '</td>').join('') + '</tr>');
+            rows.push('<tr style="color:var(--text-mid)"><td>GIRFT benchmark</td>' + girftKeys.map(k => '<td>' + (girftMeta[k].bench === null ? '—' : girftFmt(k, girftMeta[k].bench)) + '</td>').join('') + '</tr>');
+            document.getElementById('girftTableBody').innerHTML = rows.join('');
+            if (e) { e.target.parentElement.querySelectorAll('.sort-btn').forEach(b => b.classList.remove('active')); e.target.classList.add('active'); }
+        }
+        sortGirftTable('alpha', null);
+
+        let girftChart = null;
+        function showGirftMetric(k) {
+            const m = girftMeta[k];
+            const s = [...girftData].sort((a, b) => m.higherBetter ? b[k] - a[k] : a[k] - b[k]);
+            const ds = [
+                { label: m.label, data: s.map(d => d[k]), backgroundColor: s.map(d => (d.flag && k === 'dcDelivered') ? '#94A3B8' : '#007B7F'), borderRadius: 6, order: 2 },
+                { label: 'Shelford mean' + (k === 'dcDelivered' ? ', excl. UCLH' : '') + ' (' + girftFmt(k, girftMean[k]) + ')', data: s.map(() => girftMean[k]), type: 'line', borderColor: '#005A5D', borderWidth: 2, pointRadius: 0, order: 1 },
+                { label: 'National median (' + girftFmt(k, m.median) + ')', data: s.map(() => m.median), type: 'line', borderColor: '#94A3B8', borderDash: [6, 4], borderWidth: 2, pointRadius: 0, order: 1 }
+            ];
+            if (m.bench !== null) ds.push({ label: 'GIRFT benchmark (' + girftFmt(k, m.bench) + ')', data: s.map(() => m.bench), type: 'line', borderColor: '#10B981', borderDash: [3, 3], borderWidth: 2, pointRadius: 0, order: 1 });
+            const vals = s.map(d => d[k]).concat([m.median, m.bench === null ? m.median : m.bench]);
+            const minV = Math.min(...vals), maxV = Math.max(...vals), pad = (maxV - minV) * 0.25 || 1;
+            const yMin = (k === 'dcReadmit' || k === 'elReadmit' || k === 'elLos') ? 0 : Math.max(0, Math.floor((minV - pad) / 5) * 5);
+            const yMax = k === 'dcDelivered' ? 100 : Math.ceil((maxV + pad) * 10) / 10;
+            document.getElementById('girftChartTitle').textContent = m.label + ' – by Trust';
+            document.getElementById('girftChartNote').textContent = 'Source: NHS England, Open Model Health System, 12 months to Q1 2026/27. Sorted best to worst (' + (m.higherBetter ? 'higher' : 'lower') + ' is better).' + (k === 'dcDelivered' ? ' Grey bar = UCLH (see interpretation note).' : '');
+            if (girftChart) girftChart.destroy();
+            girftChart = new Chart(document.getElementById('girftChart'), {
+                type: 'bar',
+                data: { labels: s.map(d => d.name), datasets: ds },
+                options: {
+                    responsive: true, maintainAspectRatio: false,
+                    plugins: { legend: { position: 'top' }, tooltip: { callbacks: { label: ctx => ctx.dataset.label.split(' (')[0] + ': ' + girftFmt(k, ctx.parsed.y) } } },
+                    scales: { y: { min: yMin, max: yMax, ticks: { callback: v => k === 'elLos' ? v : v + '%' } } }
+                }
+            });
+            document.querySelectorAll('#girftChartBtns .chart-btn').forEach(b => b.style.background = b.getAttribute('onclick').includes("'" + k + "'") ? 'var(--shelford-dark-teal)' : '');
+        }
+        showGirftMetric('dcIntent');
+        // ===== END SURGICAL EFFICIENCY =====
 
         /* HIDDEN PENDING DATA: Financial Position section hidden pending updated Shelford CFO Monthly Update file.
         ===== FINANCE SECTION =====
